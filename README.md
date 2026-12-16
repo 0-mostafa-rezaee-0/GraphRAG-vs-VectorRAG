@@ -6,9 +6,14 @@
 </p>
 
 <p align="center">
-  <img alt="tests" src="https://img.shields.io/badge/tests-35%20passing-2E7D32">
+  <img alt="tests" src="https://img.shields.io/badge/tests-36%20passing-2E7D32">
   <img alt="multi-hop recall" src="https://img.shields.io/badge/multi--hop%20recall-graph%20100%25%20vs%20vector%2020%25-2E7D32">
   <img alt="license" src="https://img.shields.io/badge/license-MIT-blue">
+</p>
+
+<p align="center">
+  <b>Live demo:</b> <a href="https://graphrag-vs-vectorrag.vercel.app">graphrag-vs-vectorrag.vercel.app</a> · API: <a href="https://graphrag-vs-vectorrag-api.vercel.app/health">graphrag-vs-vectorrag-api.vercel.app</a><br>
+  <sub>Runs on the free Vercel plan with rule-based graph extraction: no model and no API key needed.</sub>
 </p>
 
 <details>
