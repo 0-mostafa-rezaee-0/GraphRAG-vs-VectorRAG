@@ -40,11 +40,20 @@ function layout(data: GraphData): Record<string, Point> {
     const t = 12 * (1 - step / 400) + 0.5;
     for (const id of ids) {
       const f = force[id];
-      f.x += (W / 2 - pos[id].x) * 0.05; f.y += (H / 2 - pos[id].y) * 0.05;
+      f.x += (W / 2 - pos[id].x) * 0.1; f.y += (H / 2 - pos[id].y) * 0.1;
       const m = Math.max(Math.hypot(f.x, f.y), 1);
-      pos[id].x = Math.min(W - 80, Math.max(80, pos[id].x + (f.x / m) * Math.min(m, t)));
-      pos[id].y = Math.min(H - 30, Math.max(30, pos[id].y + (f.y / m) * Math.min(m, t)));
+      pos[id].x += (f.x / m) * Math.min(m, t);
+      pos[id].y += (f.y / m) * Math.min(m, t);
     }
+  }
+  // Fit the result into the drawing area.
+  const xs = ids.map((id) => pos[id].x), ys = ids.map((id) => pos[id].y);
+  const [x0, x1, y0, y1] = [Math.min(...xs), Math.max(...xs), Math.min(...ys), Math.max(...ys)];
+  for (const id of ids) {
+    pos[id] = {
+      x: 90 + ((pos[id].x - x0) / Math.max(x1 - x0, 1)) * (W - 180),
+      y: 40 + ((pos[id].y - y0) / Math.max(y1 - y0, 1)) * (H - 70),
+    };
   }
   return pos;
 }
@@ -112,6 +121,7 @@ export default function GraphPage() {
           const seed = seeds.includes(n.id);
           return (
             <g key={n.id}>
+              <title>{`${n.id} (${n.degree} relations)`}</title>
               <circle cx={p.x} cy={p.y} r={5 + n.degree} fill={seed ? "var(--ok)" : "#8aa4e8"} stroke={seed ? "#111" : "none"} strokeWidth={2} />
               <text x={p.x} y={p.y - 9 - n.degree} fontSize={11} textAnchor="middle" fill="var(--fg)">
                 {n.id}
