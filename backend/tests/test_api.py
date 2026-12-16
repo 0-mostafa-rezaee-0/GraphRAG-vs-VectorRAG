@@ -29,3 +29,13 @@ def test_graph_and_questions():
 
 def test_eval_results():
     assert client.get("/eval/results").status_code == 200
+
+
+def test_eval_results_computed_live_when_no_saved_run(monkeypatch, tmp_path):
+    from ragcompare import api
+
+    monkeypatch.setenv("RC_RESULTS_PATH", str(tmp_path / "missing.json"))
+    api._live_results.cache_clear()
+    data = TestClient(api.app).get("/eval/results").json()
+    assert set(data["summary"]) == {"vector", "graph", "hybrid"}
+    assert data["summary"]["hybrid"]["all"]["answer_recall"] == 1.0

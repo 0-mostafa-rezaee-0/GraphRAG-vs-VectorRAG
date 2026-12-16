@@ -14,7 +14,7 @@ from pydantic import BaseModel, Field
 
 from . import __version__
 from .config import get_settings
-from .evaluate import load_questions
+from .evaluate import load_questions, run
 from .llm import answer, build_chat
 from .methods import METHODS, Comparator
 
@@ -71,6 +71,15 @@ def questions() -> list[dict]:
 @app.get("/eval/results")
 def eval_results() -> dict:
     path = get_settings().results_path
-    if not path.exists():
+    if path.exists():
+        return json.loads(path.read_text(encoding="utf-8"))
+    # No saved run (for example a slim deploy): score retrieval now. Offline mode takes milliseconds.
+    if get_settings().provider != "none":
         raise HTTPException(404, "No results yet. Run: python eval/run_eval.py")
-    return json.loads(path.read_text(encoding="utf-8"))
+    return _live_results()
+
+
+@lru_cache(maxsize=1)
+def _live_results() -> dict:
+    comp = get_comparator()
+    return run(comp.settings, comparator=comp)
