@@ -1,0 +1,1107 @@
+{
+  "run_at": "2026-12-16T11:10:27+00:00",
+  "config": {
+    "provider": "none",
+    "model": null,
+    "extractor": "rules",
+    "vector_k": 3,
+    "max_hops": 3,
+    "max_facts": 12,
+    "hybrid_k": 2
+  },
+  "index": {
+    "chunks": 26,
+    "graph_nodes": 33,
+    "graph_edges": 32,
+    "vector_build_ms": 0.53,
+    "graph_build_ms": 0.45
+  },
+  "summary": {
+    "vector": {
+      "all": {
+        "n": 26,
+        "answer_recall": 0.615,
+        "chain_recall": 0.615,
+        "answer_accuracy": null,
+        "mean_tokens": 120.346,
+        "median_latency_ms": 0.031
+      },
+      "single_hop": {
+        "n": 6,
+        "answer_recall": 1.0,
+        "chain_recall": 1.0,
+        "answer_accuracy": null,
+        "mean_tokens": 110.333,
+        "median_latency_ms": 0.03
+      },
+      "multi_hop": {
+        "n": 10,
+        "answer_recall": 0.2,
+        "chain_recall": 0.2,
+        "answer_accuracy": null,
+        "mean_tokens": 135.6,
+        "median_latency_ms": 0.032
+      },
+      "aggregation": {
+        "n": 5,
+        "answer_recall": 0.6,
+        "chain_recall": 0.6,
+        "answer_accuracy": null,
+        "mean_tokens": 119,
+        "median_latency_ms": 0.031
+      },
+      "descriptive": {
+        "n": 5,
+        "answer_recall": 1.0,
+        "chain_recall": 1.0,
+        "answer_accuracy": null,
+        "mean_tokens": 103.2,
+        "median_latency_ms": 0.028
+      }
+    },
+    "graph": {
+      "all": {
+        "n": 26,
+        "answer_recall": 0.808,
+        "chain_recall": 0.808,
+        "answer_accuracy": null,
+        "mean_tokens": 100.962,
+        "median_latency_ms": 0.089
+      },
+      "single_hop": {
+        "n": 6,
+        "answer_recall": 1.0,
+        "chain_recall": 1.0,
+        "answer_accuracy": null,
+        "mean_tokens": 91.167,
+        "median_latency_ms": 0.089
+      },
+      "multi_hop": {
+        "n": 10,
+        "answer_recall": 1.0,
+        "chain_recall": 1.0,
+        "answer_accuracy": null,
+        "mean_tokens": 101.5,
+        "median_latency_ms": 0.09
+      },
+      "aggregation": {
+        "n": 5,
+        "answer_recall": 1.0,
+        "chain_recall": 1.0,
+        "answer_accuracy": null,
+        "mean_tokens": 104.4,
+        "median_latency_ms": 0.103
+      },
+      "descriptive": {
+        "n": 5,
+        "answer_recall": 0.0,
+        "chain_recall": 0.0,
+        "answer_accuracy": null,
+        "mean_tokens": 108.2,
+        "median_latency_ms": 0.079
+      }
+    },
+    "hybrid": {
+      "all": {
+        "n": 26,
+        "answer_recall": 1.0,
+        "chain_recall": 1.0,
+        "answer_accuracy": null,
+        "mean_tokens": 183.885,
+        "median_latency_ms": 0.106
+      },
+      "single_hop": {
+        "n": 6,
+        "answer_recall": 1.0,
+        "chain_recall": 1.0,
+        "answer_accuracy": null,
+        "mean_tokens": 164.667,
+        "median_latency_ms": 0.101
+      },
+      "multi_hop": {
+        "n": 10,
+        "answer_recall": 1.0,
+        "chain_recall": 1.0,
+        "answer_accuracy": null,
+        "mean_tokens": 195.1,
+        "median_latency_ms": 0.115
+      },
+      "aggregation": {
+        "n": 5,
+        "answer_recall": 1.0,
+        "chain_recall": 1.0,
+        "answer_accuracy": null,
+        "mean_tokens": 183.6,
+        "median_latency_ms": 0.106
+      },
+      "descriptive": {
+        "n": 5,
+        "answer_recall": 1.0,
+        "chain_recall": 1.0,
+        "answer_accuracy": null,
+        "mean_tokens": 184.8,
+        "median_latency_ms": 0.105
+      }
+    }
+  },
+  "rows": [
+    {
+      "id": "s01",
+      "category": "single_hop",
+      "question": "Who leads the Imaging Team?",
+      "method": "vector",
+      "answer_recall": true,
+      "chain_recall": true,
+      "tokens": 110,
+      "latency_ms": 0.233,
+      "entities": []
+    },
+    {
+      "id": "s01",
+      "category": "single_hop",
+      "question": "Who leads the Imaging Team?",
+      "method": "graph",
+      "answer_recall": true,
+      "chain_recall": true,
+      "tokens": 116,
+      "latency_ms": 0.701,
+      "entities": [
+        "Imaging Team"
+      ]
+    },
+    {
+      "id": "s01",
+      "category": "single_hop",
+      "question": "Who leads the Imaging Team?",
+      "method": "hybrid",
+      "answer_recall": true,
+      "chain_recall": true,
+      "tokens": 199,
+      "latency_ms": 0.131,
+      "entities": [
+        "Imaging Team"
+      ]
+    },
+    {
+      "id": "s02",
+      "category": "single_hop",
+      "question": "Where is Riverside Lab located?",
+      "method": "vector",
+      "answer_recall": true,
+      "chain_recall": true,
+      "tokens": 110,
+      "latency_ms": 0.032,
+      "entities": []
+    },
+    {
+      "id": "s02",
+      "category": "single_hop",
+      "question": "Where is Riverside Lab located?",
+      "method": "graph",
+      "answer_recall": true,
+      "chain_recall": true,
+      "tokens": 84,
+      "latency_ms": 0.077,
+      "entities": [
+        "Riverside Lab"
+      ]
+    },
+    {
+      "id": "s02",
+      "category": "single_hop",
+      "question": "Where is Riverside Lab located?",
+      "method": "hybrid",
+      "answer_recall": true,
+      "chain_recall": true,
+      "tokens": 165,
+      "latency_ms": 0.098,
+      "entities": [
+        "Riverside Lab"
+      ]
+    },
+    {
+      "id": "s03",
+      "category": "single_hop",
+      "question": "Which company makes the Helix Sequencer?",
+      "method": "vector",
+      "answer_recall": true,
+      "chain_recall": true,
+      "tokens": 119,
+      "latency_ms": 0.03,
+      "entities": []
+    },
+    {
+      "id": "s03",
+      "category": "single_hop",
+      "question": "Which company makes the Helix Sequencer?",
+      "method": "graph",
+      "answer_recall": true,
+      "chain_recall": true,
+      "tokens": 89,
+      "latency_ms": 0.11,
+      "entities": [
+        "Helix Sequencer"
+      ]
+    },
+    {
+      "id": "s03",
+      "category": "single_hop",
+      "question": "Which company makes the Helix Sequencer?",
+      "method": "hybrid",
+      "answer_recall": true,
+      "chain_recall": true,
+      "tokens": 162,
+      "latency_ms": 0.107,
+      "entities": [
+        "Helix Sequencer"
+      ]
+    },
+    {
+      "id": "s04",
+      "category": "single_hop",
+      "question": "Which team runs Project Atlas?",
+      "method": "vector",
+      "answer_recall": true,
+      "chain_recall": true,
+      "tokens": 156,
+      "latency_ms": 0.031,
+      "entities": []
+    },
+    {
+      "id": "s04",
+      "category": "single_hop",
+      "question": "Which team runs Project Atlas?",
+      "method": "graph",
+      "answer_recall": true,
+      "chain_recall": true,
+      "tokens": 117,
+      "latency_ms": 0.102,
+      "entities": [
+        "Project Atlas"
+      ]
+    },
+    {
+      "id": "s04",
+      "category": "single_hop",
+      "question": "Which team runs Project Atlas?",
+      "method": "hybrid",
+      "answer_recall": true,
+      "chain_recall": true,
+      "tokens": 209,
+      "latency_ms": 0.103,
+      "entities": [
+        "Project Atlas"
+      ]
+    },
+    {
+      "id": "s05",
+      "category": "single_hop",
+      "question": "Where is Marlow Instruments headquartered?",
+      "method": "vector",
+      "answer_recall": true,
+      "chain_recall": true,
+      "tokens": 92,
+      "latency_ms": 0.026,
+      "entities": []
+    },
+    {
+      "id": "s05",
+      "category": "single_hop",
+      "question": "Where is Marlow Instruments headquartered?",
+      "method": "graph",
+      "answer_recall": true,
+      "chain_recall": true,
+      "tokens": 62,
+      "latency_ms": 0.071,
+      "entities": [
+        "Marlow Instruments"
+      ]
+    },
+    {
+      "id": "s05",
+      "category": "single_hop",
+      "question": "Where is Marlow Instruments headquartered?",
+      "method": "hybrid",
+      "answer_recall": true,
+      "chain_recall": true,
+      "tokens": 126,
+      "latency_ms": 0.091,
+      "entities": [
+        "Marlow Instruments"
+      ]
+    },
+    {
+      "id": "s06",
+      "category": "single_hop",
+      "question": "Which team is Grace Kim a member of?",
+      "method": "vector",
+      "answer_recall": true,
+      "chain_recall": true,
+      "tokens": 75,
+      "latency_ms": 0.03,
+      "entities": []
+    },
+    {
+      "id": "s06",
+      "category": "single_hop",
+      "question": "Which team is Grace Kim a member of?",
+      "method": "graph",
+      "answer_recall": true,
+      "chain_recall": true,
+      "tokens": 79,
+      "latency_ms": 0.072,
+      "entities": [
+        "Grace Kim"
+      ]
+    },
+    {
+      "id": "s06",
+      "category": "single_hop",
+      "question": "Which team is Grace Kim a member of?",
+      "method": "hybrid",
+      "answer_recall": true,
+      "chain_recall": true,
+      "tokens": 127,
+      "latency_ms": 0.096,
+      "entities": [
+        "Grace Kim"
+      ]
+    },
+    {
+      "id": "m01",
+      "category": "multi_hop",
+      "question": "In which city does the team led by Ada Okafor work?",
+      "method": "vector",
+      "answer_recall": false,
+      "chain_recall": false,
+      "tokens": 120,
+      "latency_ms": 0.031,
+      "entities": []
+    },
+    {
+      "id": "m01",
+      "category": "multi_hop",
+      "question": "In which city does the team led by Ada Okafor work?",
+      "method": "graph",
+      "answer_recall": true,
+      "chain_recall": true,
+      "tokens": 84,
+      "latency_ms": 0.079,
+      "entities": [
+        "Ada Okafor"
+      ]
+    },
+    {
+      "id": "m01",
+      "category": "multi_hop",
+      "question": "In which city does the team led by Ada Okafor work?",
+      "method": "hybrid",
+      "answer_recall": true,
+      "chain_recall": true,
+      "tokens": 158,
+      "latency_ms": 0.102,
+      "entities": [
+        "Ada Okafor"
+      ]
+    },
+    {
+      "id": "m02",
+      "category": "multi_hop",
+      "question": "In which city is the company that makes the instrument used by Project Tidewater headquartered?",
+      "method": "vector",
+      "answer_recall": false,
+      "chain_recall": false,
+      "tokens": 125,
+      "latency_ms": 0.034,
+      "entities": []
+    },
+    {
+      "id": "m02",
+      "category": "multi_hop",
+      "question": "In which city is the company that makes the instrument used by Project Tidewater headquartered?",
+      "method": "graph",
+      "answer_recall": true,
+      "chain_recall": true,
+      "tokens": 120,
+      "latency_ms": 0.104,
+      "entities": [
+        "Project Tidewater"
+      ]
+    },
+    {
+      "id": "m02",
+      "category": "multi_hop",
+      "question": "In which city is the company that makes the instrument used by Project Tidewater headquartered?",
+      "method": "hybrid",
+      "answer_recall": true,
+      "chain_recall": true,
+      "tokens": 212,
+      "latency_ms": 0.159,
+      "entities": [
+        "Project Tidewater"
+      ]
+    },
+    {
+      "id": "m03",
+      "category": "multi_hop",
+      "question": "Who leads the team that runs Project Beacon?",
+      "method": "vector",
+      "answer_recall": false,
+      "chain_recall": false,
+      "tokens": 156,
+      "latency_ms": 0.033,
+      "entities": []
+    },
+    {
+      "id": "m03",
+      "category": "multi_hop",
+      "question": "Who leads the team that runs Project Beacon?",
+      "method": "graph",
+      "answer_recall": true,
+      "chain_recall": true,
+      "tokens": 123,
+      "latency_ms": 0.088,
+      "entities": [
+        "Project Beacon"
+      ]
+    },
+    {
+      "id": "m03",
+      "category": "multi_hop",
+      "question": "Who leads the team that runs Project Beacon?",
+      "method": "hybrid",
+      "answer_recall": true,
+      "chain_recall": true,
+      "tokens": 233,
+      "latency_ms": 0.115,
+      "entities": [
+        "Project Beacon"
+      ]
+    },
+    {
+      "id": "m04",
+      "category": "multi_hop",
+      "question": "At which site does the team that runs Project Lantern work?",
+      "method": "vector",
+      "answer_recall": false,
+      "chain_recall": false,
+      "tokens": 170,
+      "latency_ms": 0.032,
+      "entities": []
+    },
+    {
+      "id": "m04",
+      "category": "multi_hop",
+      "question": "At which site does the team that runs Project Lantern work?",
+      "method": "graph",
+      "answer_recall": true,
+      "chain_recall": true,
+      "tokens": 120,
+      "latency_ms": 0.091,
+      "entities": [
+        "Project Lantern"
+      ]
+    },
+    {
+      "id": "m04",
+      "category": "multi_hop",
+      "question": "At which site does the team that runs Project Lantern work?",
+      "method": "hybrid",
+      "answer_recall": true,
+      "chain_recall": true,
+      "tokens": 244,
+      "latency_ms": 0.117,
+      "entities": [
+        "Project Lantern"
+      ]
+    },
+    {
+      "id": "m05",
+      "category": "multi_hop",
+      "question": "Which instrument does the project that Project Atlas depends on use?",
+      "method": "vector",
+      "answer_recall": true,
+      "chain_recall": true,
+      "tokens": 156,
+      "latency_ms": 0.031,
+      "entities": []
+    },
+    {
+      "id": "m05",
+      "category": "multi_hop",
+      "question": "Which instrument does the project that Project Atlas depends on use?",
+      "method": "graph",
+      "answer_recall": true,
+      "chain_recall": true,
+      "tokens": 117,
+      "latency_ms": 0.09,
+      "entities": [
+        "Project Atlas"
+      ]
+    },
+    {
+      "id": "m05",
+      "category": "multi_hop",
+      "question": "Which instrument does the project that Project Atlas depends on use?",
+      "method": "hybrid",
+      "answer_recall": true,
+      "chain_recall": true,
+      "tokens": 227,
+      "latency_ms": 0.115,
+      "entities": [
+        "Project Atlas"
+      ]
+    },
+    {
+      "id": "m06",
+      "category": "multi_hop",
+      "question": "Who leads the team that Elena Petrova belongs to?",
+      "method": "vector",
+      "answer_recall": false,
+      "chain_recall": false,
+      "tokens": 88,
+      "latency_ms": 0.032,
+      "entities": []
+    },
+    {
+      "id": "m06",
+      "category": "multi_hop",
+      "question": "Who leads the team that Elena Petrova belongs to?",
+      "method": "graph",
+      "answer_recall": true,
+      "chain_recall": true,
+      "tokens": 84,
+      "latency_ms": 0.105,
+      "entities": [
+        "Elena Petrova"
+      ]
+    },
+    {
+      "id": "m06",
+      "category": "multi_hop",
+      "question": "Who leads the team that Elena Petrova belongs to?",
+      "method": "hybrid",
+      "answer_recall": true,
+      "chain_recall": true,
+      "tokens": 139,
+      "latency_ms": 0.11,
+      "entities": [
+        "Elena Petrova"
+      ]
+    },
+    {
+      "id": "m07",
+      "category": "multi_hop",
+      "question": "In which city is the hospital that partners on Project Lantern?",
+      "method": "vector",
+      "answer_recall": true,
+      "chain_recall": true,
+      "tokens": 150,
+      "latency_ms": 0.03,
+      "entities": []
+    },
+    {
+      "id": "m07",
+      "category": "multi_hop",
+      "question": "In which city is the hospital that partners on Project Lantern?",
+      "method": "graph",
+      "answer_recall": true,
+      "chain_recall": true,
+      "tokens": 119,
+      "latency_ms": 0.106,
+      "entities": [
+        "Project Lantern"
+      ]
+    },
+    {
+      "id": "m07",
+      "category": "multi_hop",
+      "question": "In which city is the hospital that partners on Project Lantern?",
+      "method": "hybrid",
+      "answer_recall": true,
+      "chain_recall": true,
+      "tokens": 243,
+      "latency_ms": 0.12,
+      "entities": [
+        "Project Lantern"
+      ]
+    },
+    {
+      "id": "m08",
+      "category": "multi_hop",
+      "question": "Which company makes the scanner used by the project that Project Beacon depends on?",
+      "method": "vector",
+      "answer_recall": false,
+      "chain_recall": false,
+      "tokens": 170,
+      "latency_ms": 0.032,
+      "entities": []
+    },
+    {
+      "id": "m08",
+      "category": "multi_hop",
+      "question": "Which company makes the scanner used by the project that Project Beacon depends on?",
+      "method": "graph",
+      "answer_recall": true,
+      "chain_recall": true,
+      "tokens": 128,
+      "latency_ms": 0.102,
+      "entities": [
+        "Project Beacon"
+      ]
+    },
+    {
+      "id": "m08",
+      "category": "multi_hop",
+      "question": "Which company makes the scanner used by the project that Project Beacon depends on?",
+      "method": "hybrid",
+      "answer_recall": true,
+      "chain_recall": true,
+      "tokens": 238,
+      "latency_ms": 0.128,
+      "entities": [
+        "Project Beacon"
+      ]
+    },
+    {
+      "id": "m09",
+      "category": "multi_hop",
+      "question": "In which city does Farid Haddad's team work?",
+      "method": "vector",
+      "answer_recall": false,
+      "chain_recall": false,
+      "tokens": 113,
+      "latency_ms": 0.029,
+      "entities": []
+    },
+    {
+      "id": "m09",
+      "category": "multi_hop",
+      "question": "In which city does Farid Haddad's team work?",
+      "method": "graph",
+      "answer_recall": true,
+      "chain_recall": true,
+      "tokens": 60,
+      "latency_ms": 0.076,
+      "entities": [
+        "Farid Haddad"
+      ]
+    },
+    {
+      "id": "m09",
+      "category": "multi_hop",
+      "question": "In which city does Farid Haddad's team work?",
+      "method": "hybrid",
+      "answer_recall": true,
+      "chain_recall": true,
+      "tokens": 127,
+      "latency_ms": 0.1,
+      "entities": [
+        "Farid Haddad"
+      ]
+    },
+    {
+      "id": "m10",
+      "category": "multi_hop",
+      "question": "Who leads the team based at Summit Office?",
+      "method": "vector",
+      "answer_recall": false,
+      "chain_recall": false,
+      "tokens": 108,
+      "latency_ms": 0.034,
+      "entities": []
+    },
+    {
+      "id": "m10",
+      "category": "multi_hop",
+      "question": "Who leads the team based at Summit Office?",
+      "method": "graph",
+      "answer_recall": true,
+      "chain_recall": true,
+      "tokens": 60,
+      "latency_ms": 0.078,
+      "entities": [
+        "Summit Office"
+      ]
+    },
+    {
+      "id": "m10",
+      "category": "multi_hop",
+      "question": "Who leads the team based at Summit Office?",
+      "method": "hybrid",
+      "answer_recall": true,
+      "chain_recall": true,
+      "tokens": 130,
+      "latency_ms": 0.102,
+      "entities": [
+        "Summit Office"
+      ]
+    },
+    {
+      "id": "g01",
+      "category": "aggregation",
+      "question": "Which people are members of the Imaging Team?",
+      "method": "vector",
+      "answer_recall": true,
+      "chain_recall": true,
+      "tokens": 100,
+      "latency_ms": 0.03,
+      "entities": []
+    },
+    {
+      "id": "g01",
+      "category": "aggregation",
+      "question": "Which people are members of the Imaging Team?",
+      "method": "graph",
+      "answer_recall": true,
+      "chain_recall": true,
+      "tokens": 116,
+      "latency_ms": 0.081,
+      "entities": [
+        "Imaging Team"
+      ]
+    },
+    {
+      "id": "g01",
+      "category": "aggregation",
+      "question": "Which people are members of the Imaging Team?",
+      "method": "hybrid",
+      "answer_recall": true,
+      "chain_recall": true,
+      "tokens": 170,
+      "latency_ms": 0.103,
+      "entities": [
+        "Imaging Team"
+      ]
+    },
+    {
+      "id": "g02",
+      "category": "aggregation",
+      "question": "Which teams are based at North Campus?",
+      "method": "vector",
+      "answer_recall": true,
+      "chain_recall": true,
+      "tokens": 117,
+      "latency_ms": 0.031,
+      "entities": []
+    },
+    {
+      "id": "g02",
+      "category": "aggregation",
+      "question": "Which teams are based at North Campus?",
+      "method": "graph",
+      "answer_recall": true,
+      "chain_recall": true,
+      "tokens": 125,
+      "latency_ms": 0.092,
+      "entities": [
+        "North Campus"
+      ]
+    },
+    {
+      "id": "g02",
+      "category": "aggregation",
+      "question": "Which teams are based at North Campus?",
+      "method": "hybrid",
+      "answer_recall": true,
+      "chain_recall": true,
+      "tokens": 201,
+      "latency_ms": 0.104,
+      "entities": [
+        "North Campus"
+      ]
+    },
+    {
+      "id": "g03",
+      "category": "aggregation",
+      "question": "Which team leads work at sites in Edinburgh?",
+      "method": "vector",
+      "answer_recall": false,
+      "chain_recall": false,
+      "tokens": 105,
+      "latency_ms": 0.031,
+      "entities": []
+    },
+    {
+      "id": "g03",
+      "category": "aggregation",
+      "question": "Which team leads work at sites in Edinburgh?",
+      "method": "graph",
+      "answer_recall": true,
+      "chain_recall": true,
+      "tokens": 93,
+      "latency_ms": 0.111,
+      "entities": [
+        "Edinburgh"
+      ]
+    },
+    {
+      "id": "g03",
+      "category": "aggregation",
+      "question": "Which team leads work at sites in Edinburgh?",
+      "method": "hybrid",
+      "answer_recall": true,
+      "chain_recall": true,
+      "tokens": 172,
+      "latency_ms": 0.106,
+      "entities": [
+        "Edinburgh"
+      ]
+    },
+    {
+      "id": "g04",
+      "category": "aggregation",
+      "question": "Which projects depend on another project?",
+      "method": "vector",
+      "answer_recall": true,
+      "chain_recall": true,
+      "tokens": 156,
+      "latency_ms": 0.026,
+      "entities": []
+    },
+    {
+      "id": "g04",
+      "category": "aggregation",
+      "question": "Which projects depend on another project?",
+      "method": "graph",
+      "answer_recall": true,
+      "chain_recall": true,
+      "tokens": 63,
+      "latency_ms": 0.103,
+      "entities": []
+    },
+    {
+      "id": "g04",
+      "category": "aggregation",
+      "question": "Which projects depend on another project?",
+      "method": "hybrid",
+      "answer_recall": true,
+      "chain_recall": true,
+      "tokens": 174,
+      "latency_ms": 0.106,
+      "entities": []
+    },
+    {
+      "id": "g05",
+      "category": "aggregation",
+      "question": "Which projects are run by teams based at North Campus?",
+      "method": "vector",
+      "answer_recall": false,
+      "chain_recall": false,
+      "tokens": 117,
+      "latency_ms": 0.047,
+      "entities": []
+    },
+    {
+      "id": "g05",
+      "category": "aggregation",
+      "question": "Which projects are run by teams based at North Campus?",
+      "method": "graph",
+      "answer_recall": true,
+      "chain_recall": true,
+      "tokens": 125,
+      "latency_ms": 0.121,
+      "entities": [
+        "North Campus"
+      ]
+    },
+    {
+      "id": "g05",
+      "category": "aggregation",
+      "question": "Which projects are run by teams based at North Campus?",
+      "method": "hybrid",
+      "answer_recall": true,
+      "chain_recall": true,
+      "tokens": 201,
+      "latency_ms": 0.123,
+      "entities": [
+        "North Campus"
+      ]
+    },
+    {
+      "id": "d01",
+      "category": "descriptive",
+      "question": "What does Project Lantern study?",
+      "method": "vector",
+      "answer_recall": true,
+      "chain_recall": true,
+      "tokens": 170,
+      "latency_ms": 0.027,
+      "entities": []
+    },
+    {
+      "id": "d01",
+      "category": "descriptive",
+      "question": "What does Project Lantern study?",
+      "method": "graph",
+      "answer_recall": false,
+      "chain_recall": false,
+      "tokens": 120,
+      "latency_ms": 0.081,
+      "entities": [
+        "Project Lantern"
+      ]
+    },
+    {
+      "id": "d01",
+      "category": "descriptive",
+      "question": "What does Project Lantern study?",
+      "method": "hybrid",
+      "answer_recall": true,
+      "chain_recall": true,
+      "tokens": 244,
+      "latency_ms": 0.11,
+      "entities": [
+        "Project Lantern"
+      ]
+    },
+    {
+      "id": "d02",
+      "category": "descriptive",
+      "question": "How long are the reads produced by the Helix Sequencer?",
+      "method": "vector",
+      "answer_recall": true,
+      "chain_recall": true,
+      "tokens": 110,
+      "latency_ms": 0.033,
+      "entities": []
+    },
+    {
+      "id": "d02",
+      "category": "descriptive",
+      "question": "How long are the reads produced by the Helix Sequencer?",
+      "method": "graph",
+      "answer_recall": false,
+      "chain_recall": false,
+      "tokens": 89,
+      "latency_ms": 0.08,
+      "entities": [
+        "Helix Sequencer"
+      ]
+    },
+    {
+      "id": "d02",
+      "category": "descriptive",
+      "question": "How long are the reads produced by the Helix Sequencer?",
+      "method": "hybrid",
+      "answer_recall": true,
+      "chain_recall": true,
+      "tokens": 154,
+      "latency_ms": 0.105,
+      "entities": [
+        "Helix Sequencer"
+      ]
+    },
+    {
+      "id": "d03",
+      "category": "descriptive",
+      "question": "When did North Campus open?",
+      "method": "vector",
+      "answer_recall": true,
+      "chain_recall": true,
+      "tokens": 117,
+      "latency_ms": 0.052,
+      "entities": []
+    },
+    {
+      "id": "d03",
+      "category": "descriptive",
+      "question": "When did North Campus open?",
+      "method": "graph",
+      "answer_recall": false,
+      "chain_recall": false,
+      "tokens": 125,
+      "latency_ms": 0.078,
+      "entities": [
+        "North Campus"
+      ]
+    },
+    {
+      "id": "d03",
+      "category": "descriptive",
+      "question": "When did North Campus open?",
+      "method": "hybrid",
+      "answer_recall": true,
+      "chain_recall": true,
+      "tokens": 201,
+      "latency_ms": 0.095,
+      "entities": [
+        "North Campus"
+      ]
+    },
+    {
+      "id": "d04",
+      "category": "descriptive",
+      "question": "What did Dara Mensah train as?",
+      "method": "vector",
+      "answer_recall": true,
+      "chain_recall": true,
+      "tokens": 33,
+      "latency_ms": 0.025,
+      "entities": []
+    },
+    {
+      "id": "d04",
+      "category": "descriptive",
+      "question": "What did Dara Mensah train as?",
+      "method": "graph",
+      "answer_recall": false,
+      "chain_recall": false,
+      "tokens": 87,
+      "latency_ms": 0.068,
+      "entities": [
+        "Dara Mensah"
+      ]
+    },
+    {
+      "id": "d04",
+      "category": "descriptive",
+      "question": "What did Dara Mensah train as?",
+      "method": "hybrid",
+      "answer_recall": true,
+      "chain_recall": true,
+      "tokens": 120,
+      "latency_ms": 0.087,
+      "entities": [
+        "Dara Mensah"
+      ]
+    },
+    {
+      "id": "d05",
+      "category": "descriptive",
+      "question": "How many beds does St Brigid Hospital have?",
+      "method": "vector",
+      "answer_recall": true,
+      "chain_recall": true,
+      "tokens": 86,
+      "latency_ms": 0.028,
+      "entities": []
+    },
+    {
+      "id": "d05",
+      "category": "descriptive",
+      "question": "How many beds does St Brigid Hospital have?",
+      "method": "graph",
+      "answer_recall": false,
+      "chain_recall": false,
+      "tokens": 120,
+      "latency_ms": 0.079,
+      "entities": [
+        "St Brigid Hospital"
+      ]
+    },
+    {
+      "id": "d05",
+      "category": "descriptive",
+      "question": "How many beds does St Brigid Hospital have?",
+      "method": "hybrid",
+      "answer_recall": true,
+      "chain_recall": true,
+      "tokens": 205,
+      "latency_ms": 0.107,
+      "entities": [
+        "St Brigid Hospital"
+      ]
+    }
+  ]
+}

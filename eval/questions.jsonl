@@ -1,0 +1,26 @@
+{"id": "s01", "category": "single_hop", "question": "Who leads the Imaging Team?", "answers": ["Ada Okafor"], "chain": ["Imaging Team", "Ada Okafor"]}
+{"id": "s02", "category": "single_hop", "question": "Where is Riverside Lab located?", "answers": ["Porto"], "chain": ["Riverside Lab", "Porto"]}
+{"id": "s03", "category": "single_hop", "question": "Which company makes the Helix Sequencer?", "answers": ["Corvid Systems"], "chain": ["Helix Sequencer", "Corvid Systems"]}
+{"id": "s04", "category": "single_hop", "question": "Which team runs Project Atlas?", "answers": ["Data Platform Team"], "chain": ["Project Atlas", "Data Platform Team"]}
+{"id": "s05", "category": "single_hop", "question": "Where is Marlow Instruments headquartered?", "answers": ["Osaka"], "chain": ["Marlow Instruments", "Osaka"]}
+{"id": "s06", "category": "single_hop", "question": "Which team is Grace Kim a member of?", "answers": ["Genomics Team"], "chain": ["Grace Kim", "Genomics Team"]}
+{"id": "m01", "category": "multi_hop", "question": "In which city does the team led by Ada Okafor work?", "answers": ["Porto"], "chain": ["Ada Okafor", "Imaging Team", "Riverside Lab", "Porto"]}
+{"id": "m02", "category": "multi_hop", "question": "In which city is the company that makes the instrument used by Project Tidewater headquartered?", "answers": ["Toronto"], "chain": ["Project Tidewater", "Helix Sequencer", "Corvid Systems", "Toronto"]}
+{"id": "m03", "category": "multi_hop", "question": "Who leads the team that runs Project Beacon?", "answers": ["Dara Mensah"], "chain": ["Project Beacon", "Clinical Operations Team", "Dara Mensah"]}
+{"id": "m04", "category": "multi_hop", "question": "At which site does the team that runs Project Lantern work?", "answers": ["Riverside Lab"], "chain": ["Project Lantern", "Imaging Team", "Riverside Lab"]}
+{"id": "m05", "category": "multi_hop", "question": "Which instrument does the project that Project Atlas depends on use?", "answers": ["Helix Sequencer"], "chain": ["Project Atlas", "Project Tidewater", "Helix Sequencer"]}
+{"id": "m06", "category": "multi_hop", "question": "Who leads the team that Elena Petrova belongs to?", "answers": ["Ada Okafor"], "chain": ["Elena Petrova", "Imaging Team", "Ada Okafor"]}
+{"id": "m07", "category": "multi_hop", "question": "In which city is the hospital that partners on Project Lantern?", "answers": ["Dublin"], "chain": ["Project Lantern", "St Brigid Hospital", "Dublin"]}
+{"id": "m08", "category": "multi_hop", "question": "Which company makes the scanner used by the project that Project Beacon depends on?", "answers": ["Marlow Instruments"], "chain": ["Project Beacon", "Project Lantern", "Vireo Scanner", "Marlow Instruments"]}
+{"id": "m09", "category": "multi_hop", "question": "In which city does Farid Haddad's team work?", "answers": ["Denver"], "chain": ["Farid Haddad", "Data Platform Team", "Summit Office", "Denver"]}
+{"id": "m10", "category": "multi_hop", "question": "Who leads the team based at Summit Office?", "answers": ["Chen Wei"], "chain": ["Summit Office", "Data Platform Team", "Chen Wei"]}
+{"id": "g01", "category": "aggregation", "question": "Which people are members of the Imaging Team?", "answers": ["Elena Petrova", "Isla Novak"], "chain": ["Imaging Team", "Elena Petrova", "Isla Novak"]}
+{"id": "g02", "category": "aggregation", "question": "Which teams are based at North Campus?", "answers": ["Genomics Team", "Clinical Operations Team"], "chain": ["North Campus", "Genomics Team", "Clinical Operations Team"]}
+{"id": "g03", "category": "aggregation", "question": "Which team leads work at sites in Edinburgh?", "answers": ["Bruno Lindqvist", "Dara Mensah"], "chain": ["Edinburgh", "North Campus", "Genomics Team", "Clinical Operations Team", "Bruno Lindqvist", "Dara Mensah"]}
+{"id": "g04", "category": "aggregation", "question": "Which projects depend on another project?", "answers": ["Project Atlas", "Project Beacon"], "chain": ["Project Atlas", "Project Tidewater", "Project Beacon", "Project Lantern"]}
+{"id": "g05", "category": "aggregation", "question": "Which projects are run by teams based at North Campus?", "answers": ["Project Tidewater", "Project Beacon"], "chain": ["North Campus", "Genomics Team", "Clinical Operations Team", "Project Tidewater", "Project Beacon"]}
+{"id": "d01", "category": "descriptive", "question": "What does Project Lantern study?", "answers": ["liver fibrosis"], "chain": ["Project Lantern", "liver fibrosis"]}
+{"id": "d02", "category": "descriptive", "question": "How long are the reads produced by the Helix Sequencer?", "answers": ["50,000"], "chain": ["Helix Sequencer", "50,000"]}
+{"id": "d03", "category": "descriptive", "question": "When did North Campus open?", "answers": ["2014"], "chain": ["North Campus", "2014"]}
+{"id": "d04", "category": "descriptive", "question": "What did Dara Mensah train as?", "answers": ["research nurse"], "chain": ["Dara Mensah", "research nurse"]}
+{"id": "d05", "category": "descriptive", "question": "How many beds does St Brigid Hospital have?", "answers": ["600"], "chain": ["St Brigid Hospital", "600"]}
