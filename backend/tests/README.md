@@ -21,6 +21,6 @@ Proof that each step works and that the comparison's main finding does not silen
 
 ```bash
 cd backend
-pytest              # all 35 tests, about 1 second
+pytest              # all 36 tests, about 1 second
 pytest -k graph     # only graph tests
 ```

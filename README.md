@@ -102,7 +102,7 @@ cd GraphRAG-vs-VectorRAG
 # 1) Backend
 python -m venv .venv && source .venv/bin/activate
 pip install -r backend/requirements-dev.txt
-cd backend && pytest && cd ..                 # 35 tests, about 1 second
+cd backend && pytest && cd ..                 # 36 tests, about 1 second
 python eval/run_eval.py                       # prints the results table
 uvicorn ragcompare.api:app --app-dir backend --reload --port 8000
 
