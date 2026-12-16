@@ -15,6 +15,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           <span className="brand">GraphRAG vs Vector RAG</span>
           <nav>
             <Link href="/">Compare</Link>
+            <Link href="/graph">Graph</Link>
             <Link href="/eval">Evaluation</Link>
           </nav>
         </header>

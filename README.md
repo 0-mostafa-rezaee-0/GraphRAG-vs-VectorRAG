@@ -108,6 +108,8 @@ npm install
 npm run dev                                   # http://localhost:3000
 ```
 
+The app has three pages: **Compare** (one question, three columns of context), **Graph** (the knowledge graph with the walked facts highlighted) and **Evaluation** (the results table and a per-question grid).
+
 Try the API directly:
 
 ```bash
@@ -158,7 +160,7 @@ GraphRAG-vs-VectorRAG/
 │   └── tests/          unit, API and comparison-gate tests
 ├── data/corpus/        the documents (a synthetic research company)
 ├── eval/               questions, run script, results
-├── frontend/           Next.js app: side-by-side compare page and evaluation table
+├── frontend/           Next.js app: side-by-side compare page, graph view, evaluation table
 ├── docs/               architecture and evaluation notes
 └── .github/workflows/  CI: tests, results table, frontend build
 ```
@@ -181,7 +183,6 @@ Every folder has its own README that explains what is inside.
 # 10. Roadmap
 
 - [ ] Dense embeddings (a small open model) as a fourth method
-- [ ] Graph view in the frontend (react-force-graph) highlighting the walked path
 - [ ] LLM-built graph vs rule-built graph: edge precision and recall
 - [ ] A larger open corpus with a public multi-hop question set
 - [ ] Neo4j AuraDB Free backend behind the same graph interface

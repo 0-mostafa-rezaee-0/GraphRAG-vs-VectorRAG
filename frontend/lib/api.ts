@@ -63,3 +63,9 @@ export const compare = (question: string) =>
 
 export const getQuestions = () => request<Question[]>("/questions");
 export const getEvalResults = () => request<EvalResult>("/eval/results");
+
+export type GraphEdge = { subject: string; relation: string; object: string; source: string; sentence: string };
+export type GraphData = { nodes: { id: string; degree: number }[]; edges: GraphEdge[] };
+
+export const getGraph = () => request<GraphData>("/graph");
+export const factText = (e: GraphEdge) => `${e.subject} ${e.relation.replaceAll("_", " ")} ${e.object}.`;
